@@ -382,6 +382,7 @@ script = ExtResource("11_health")
 use_player_data = true
 
 [node name="WorldBorders" type="StaticBody2D" parent="." unique_id=690790396]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders" unique_id=421098934]
 position = Vector2(-9, 301)
@@ -585,6 +586,7 @@ position = Vector2(2550, 520)
 activate_instant = true
 only_activate_once = true
 persistent_once_id = &"lvl4_reflection"
+box_placement = 3
 dialogue = Array[ExtResource("9_dialogue_entry")]([SubResource("MidDialogue")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ReflectionDialogueArea" unique_id=1594470452]

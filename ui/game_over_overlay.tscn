@@ -13,15 +13,19 @@ script = ExtResource("1_facph")
 
 [node name="BlurRect" type="ColorRect" parent="." unique_id=59992143]
 material = SubResource("ShaderMaterial_v8lvw")
-custom_minimum_size = Vector2(1152, 648)
-anchors_preset = -1
-offset_right = 1152.0
-offset_bottom = 648.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="CenterContainer" type="CenterContainer" parent="BlurRect" unique_id=2057111353]
-layout_mode = 0
-offset_right = 1152.0
-offset_bottom = 648.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="PanelContainer" type="PanelContainer" parent="BlurRect/CenterContainer" unique_id=1969245617]
 layout_mode = 2
@@ -38,6 +42,7 @@ theme_override_constants/margin_bottom = 50
 [node name="Label" type="Label" parent="BlurRect/CenterContainer/PanelContainer/VBoxContainer" unique_id=2036327868]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_kq304")
+theme_override_font_sizes/font_size = 32
 text = "You got out-larped! :("
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -46,10 +51,12 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("3_kq304")
+theme_override_font_sizes/font_size = 24
 text = "RESPAWN"
 
 [node name="MenuButton" type="Button" parent="BlurRect/CenterContainer/PanelContainer/VBoxContainer" unique_id=1967831949]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("3_kq304")
+theme_override_font_sizes/font_size = 24
 text = "MAIN MENU"

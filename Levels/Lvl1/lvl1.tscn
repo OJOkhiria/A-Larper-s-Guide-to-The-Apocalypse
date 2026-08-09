@@ -403,23 +403,27 @@ sprite_frames = SubResource("SpriteFrames_0ma7k")
 animation = &"crouch_walk"
 
 [node name="StandingCollision" type="CollisionShape2D" parent="Player(Lvl1)" unique_id=656056684]
+visible = false
 z_index = 1
 position = Vector2(24.062492, 575.43756)
 shape = SubResource("RectangleShape2D_7mycd")
 
 [node name="CrouchingCollision" type="CollisionShape2D" parent="Player(Lvl1)" unique_id=2080720052]
+visible = false
 z_index = 1
 position = Vector2(24.062492, 588.43756)
 shape = SubResource("RectangleShape2D_yu314")
 disabled = true
 
 [node name="StandingClearance" type="ShapeCast2D" parent="Player(Lvl1)" unique_id=1149229776]
+visible = false
 z_index = 1
 position = Vector2(18.062492, 552.93756)
 shape = SubResource("RectangleShape2D_rxotw")
 target_position = Vector2(13, -6)
 
 [node name="Camera2D" type="Camera2D" parent="Player(Lvl1)" unique_id=147484526 node_paths=PackedStringArray("top_left", "bottom_right")]
+visible = false
 position = Vector2(208, 514)
 zoom = Vector2(2.5, 2.5)
 limit_left = 2
@@ -448,11 +452,13 @@ sprite_frames = SubResource("SpriteFrames_5rnc8")
 animation = &"throw"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="The Bomber (lvl 1)" unique_id=2102604750]
+visible = false
 z_index = 1
 position = Vector2(729, 582.75)
 shape = SubResource("RectangleShape2D_0ma7k")
 
 [node name="DetectionArea" type="Area2D" parent="The Bomber (lvl 1)" unique_id=119613211]
+visible = false
 script = SubResource("GDScript_v7f56")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="The Bomber (lvl 1)/DetectionArea" unique_id=39579852]
@@ -478,6 +484,7 @@ scale = Vector2(0.7948967, 0.78444874)
 texture = ExtResource("19_yycmp")
 
 [node name="WorldBorders" type="StaticBody2D" parent="." unique_id=1823116970]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders" unique_id=1593123530]
 position = Vector2(-9, 301)
@@ -500,6 +507,7 @@ dialogue = Array[ExtResource("21_xgks1")]([SubResource("Resource_dc0bb"), SubRes
 camera_target_path = NodePath("../CameraFocusPoint")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DialogueArea2D" unique_id=1955166417]
+visible = false
 position = Vector2(153, 579)
 shape = SubResource("RectangleShape2D_fr3s5")
 
@@ -515,6 +523,7 @@ dialogue_system_scene = ExtResource("28_v5ypr")
 bomber_bomb_dialogue = Array[ExtResource("21_xgks1")]([SubResource("Resource_v7f56"), SubResource("Resource_h6diq"), SubResource("Resource_jvm1p")])
 
 [node name="ExitArea" type="Area2D" parent="." unique_id=2112095006]
+visible = false
 script = ExtResource("32_q2wb1")
 destination_level_index = 2
 

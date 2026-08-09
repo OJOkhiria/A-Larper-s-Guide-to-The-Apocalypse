@@ -402,6 +402,7 @@ script = ExtResource("11_health")
 use_player_data = true
 
 [node name="WorldBorders" type="StaticBody2D" parent="." unique_id=2044664734]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders" unique_id=234537723]
 position = Vector2(-9, 301)

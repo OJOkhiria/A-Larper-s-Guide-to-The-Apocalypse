@@ -384,24 +384,29 @@ sprite_frames = SubResource("SpriteFrames_s7fet")
 animation = &"crouch_walk"
 
 [node name="StandingCollision" type="CollisionShape2D" parent="Player(Lvl3)" unique_id=1714179095]
+visible = false
 z_index = 1
 position = Vector2(87.06249, 577.43756)
 shape = SubResource("RectangleShape2D_u13mc")
 
 [node name="CrouchingCollision" type="CollisionShape2D" parent="Player(Lvl3)" unique_id=1897450817]
+visible = false
 z_index = 1
 position = Vector2(87.06249, 590.43756)
 shape = SubResource("RectangleShape2D_27lpv")
 disabled = true
 
 [node name="StandingClearance" type="ShapeCast2D" parent="Player(Lvl3)" unique_id=1272303521]
+visible = false
 z_index = 1
 position = Vector2(81.06249, 554.93756)
 shape = SubResource("RectangleShape2D_trjbo")
 target_position = Vector2(13, -6)
 
 [node name="Camera2D" type="Camera2D" parent="Player(Lvl3)" unique_id=669886135]
+visible = false
 position = Vector2(208, 514)
+ignore_rotation = false
 zoom = Vector2(2.5, 2.5)
 limit_left = 2
 limit_top = -89
@@ -421,6 +426,7 @@ tile_set = SubResource("TileSet_i3fks")
 script = ExtResource("30_platform_collision")
 
 [node name="WorldBorders" type="StaticBody2D" parent="." unique_id=2062988285]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders" unique_id=499277516]
 position = Vector2(-9, 301)

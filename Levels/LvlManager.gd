@@ -45,6 +45,15 @@ func load_main_menu() -> void:
 	await _transition_to_scene(MAIN_MENU_PATH)
 
 
+func reset_run_and_load_main_menu() -> void:
+	# Autoloads are not recreated when changing scenes. Clear their per-run
+	# progress before returning to the title so every level starts fresh.
+	PlayerData.reset_run_state()
+	current_level_index = 0
+	get_tree().paused = false
+	await _transition_to_scene(MAIN_MENU_PATH)
+
+
 func _transition_to_scene(
 	scene_path: String,
 	new_level_index: int = -1

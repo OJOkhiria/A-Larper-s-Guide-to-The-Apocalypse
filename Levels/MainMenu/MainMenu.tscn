@@ -24,8 +24,8 @@ script = ExtResource("1_xx2bx")
 
 [node name="Background" type="ColorRect" parent="." unique_id=1770003850]
 layout_mode = 0
-offset_right = 1904.0
-offset_bottom = 986.0
+offset_right = 2846.0
+offset_bottom = 2096.0
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 

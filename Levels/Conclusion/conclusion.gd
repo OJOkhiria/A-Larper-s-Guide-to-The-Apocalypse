@@ -17,4 +17,4 @@ func _ready() -> void:
 func _return_to_title() -> void:
 	if return_button != null:
 		return_button.disabled = true
-	LvlManager.load_main_menu()
+	LvlManager.reset_run_and_load_main_menu()

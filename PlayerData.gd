@@ -1,7 +1,9 @@
 extends Node
 
 
-var max_health: int = 3
+const DEFAULT_MAX_HEALTH := 3
+
+var max_health: int = DEFAULT_MAX_HEALTH
 
 var _pending_death_source: StringName = &""
 # Dialogue areas are recreated when a level reloads. Keep their completed
@@ -49,3 +51,12 @@ func has_collected_item(item_id: StringName) -> bool:
 func mark_item_collected(item_id: StringName) -> void:
 	if item_id != &"":
 		_collected_item_ids[item_id] = true
+
+
+func reset_run_state() -> void:
+	# PlayerData persists across scene changes, so reset every value that is
+	# intended to last only for the current playthrough.
+	max_health = DEFAULT_MAX_HEALTH
+	_pending_death_source = &""
+	_completed_dialogue_ids.clear()
+	_collected_item_ids.clear()
